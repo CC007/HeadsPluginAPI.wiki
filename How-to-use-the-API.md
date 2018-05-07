@@ -24,3 +24,24 @@ hu.setDatabaseLoader(new MineSkinLoader()); // for connecting to the mineskin.or
 hu.setDatabaseLoader(new MinecraftHeadsLoader(sender)); // for connecting to the minecraft-heads.com database (where sender is a CommandSender to send messages to, because of how slow this connection is)
 hu.setDatabaseLoader(HeadsPlugin.getDefaultDatabaseLoader()); // for selecting the default database (freshcoal). Always use this after changing the connection when you are done with requesting heads from the database, for backwards compatibility!
 ```
+
+## HeadCreator
+This class is used to get an itemstack or itemstack list of the heads. Example:
+
+```java
+List<ItemStack> itemStacks = HeadCreator.getItemStacks(heads);
+```
+You can then use these itemstacks to give the heads to the player, show them in an inventory, etc.
+
+For a full list of methods, click here: [link](https://cc007.github.io/HeadsPluginAPI/v1.7.0/apidocs/com/github/cc007/headsplugin/bukkit/HeadCreator.html)
+
+## HeadPlacer
+This class is a helper class to place the heads somewhere in the world. Example:
+```java
+ItemStack head = ...; // the head itemstack that you want to place in the world
+int x, y, z = ...; // the x, y and z coordinates for where to put the head
+int rotation = ...; // how the head should be rotated
+World world = ...; // the world where you want to place the head
+HeadsPlacer.placeHead(itemStack, x, y, z, rotation, world, Bukkit.getLogger()); // choose the logger that you prefer, like Bukkit.getLogger() or plugin.getLogger()
+```
+For a full list of methods, click here: [link](https://cc007.github.io/HeadsPluginAPI/v1.7.0/apidocs/com/github/cc007/headsplugin/bukkit/HeadsPlacer.html)
