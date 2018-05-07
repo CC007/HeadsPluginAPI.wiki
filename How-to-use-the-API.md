@@ -25,7 +25,7 @@ hu.setDatabaseLoader(new FreshCoalLoader());
 // for connecting to the mineskin.org database
 hu.setDatabaseLoader(new MineSkinLoader()); 
 
-// for connecting to the minecraft-heads.com database (where sender is a CommandSender to send messages to, because of how slow this connection is)
+// for connecting to the minecraft-heads.com database (where sender is a CommandSender to send progress messages to, because of how slow this connection is)
 hu.setDatabaseLoader(new MinecraftHeadsLoader(sender)); 
 
 // for selecting the default database (freshcoal). Always use this after changing the connection when you are done with requesting heads from the database, for backwards compatibility!
