@@ -15,7 +15,7 @@ For a full list of methods, you can look here: [link](https://cc007.github.io/He
 
 ## DatabaseLoader
 
-This is an interface that is used to connect to a certain heads database. It has 3 implementing classes: FreshCoalLoader, MineSkinLoader and MinecraftHeadsLoader.
+This is an interface that is used to connect to a certain heads database. It has 3 implementing classes: `FreshCoalLoader`, `MineSkinLoader` and `MinecraftHeadsLoader`.
 
 To select which database to select to, you have to do the following:
 ```java
