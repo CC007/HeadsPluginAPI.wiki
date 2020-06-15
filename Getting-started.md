@@ -33,6 +33,6 @@ To use this dependency, you need to add the following repository to your maven p
 
 ## Javadoc
 
-To get a better description of what all the functions in the API do, you an attach a javadoc file to the HeadsPluginAPI library/dependency. You can find the Javadoc file here: https://cc007.github.io/HeadsPluginAPI/v2.0.0/HeadsPluginAPI-2.0.0-javadoc.jar
+To get a better description of what all the functions in the API do, you an attach a javadoc file to the HeadsPluginAPI library/dependency. You can find the Javadoc file here: https://cc007.github.io/HeadsPluginAPI/v2.0.0/headsplugin-api-2.0.0-javadoc.jar
 
 If you want to look at the javadoc yourself, you can find it here: https://cc007.github.io/HeadsPluginAPI/v2.0.0/apidocs/
