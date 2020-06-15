@@ -2,13 +2,29 @@
 
 ---
 
+
+
+## API dependency
 If you want to use the API in your own plugin, you can import the following dependency into your maven project:
 ```
 <!-- HeadsPlugin API -->
 <dependency>
-    <groupId>com.github.cc007</groupId>
+    <groupId>com.github.CC007.headsplugin-build</groupId>
     <artifactId>headsplugin-api</artifactId>
     <version>2.0.0</version>
     <scope>provided</scope>
 </dependency>
+
+```
+
+### Repository
+
+To use this dependency, you need to add the following repository to your maven project:
+```
+<repositories>
+	<repository>
+		<id>jitpack.io</id>
+		<url>https://jitpack.io</url>
+	</repository>
+</repositories>
 ```
