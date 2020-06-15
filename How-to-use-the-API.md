@@ -34,4 +34,4 @@ This API provides the following services:
 | HeadSearcher          | getHeadSearcher()          | Used for retrieving heads based on a search term or UUID |
 | HeadToItemstackMapper | getHeadToItemstackMapper() | Used to turn a Head object into a Bukkit Itemstack object |
 
-For a more in depth description, you can check the API
+For a more in depth description, you can check the [javadoc](https://cc007.github.io/HeadsPluginAPI/v2.0.0/apidocs/)
