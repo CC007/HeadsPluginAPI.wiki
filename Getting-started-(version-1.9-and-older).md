@@ -18,7 +18,7 @@ You can add the following dependency to your `pom.xml` file:
 <dependency>
     <groupId>${project.groupId}</groupId>
     <artifactId>HeadsPluginAPI</artifactId>
-    <version>1.7.0</version>
+    <version>x.x.x</version>
     <scope>system</scope> 
     <systemPath>path/to/HeadsPluginAPI-x.x.x.jar</systemPath>
 </dependency>
