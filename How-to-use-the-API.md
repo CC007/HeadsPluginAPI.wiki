@@ -2,7 +2,7 @@
 
 The api provides a multitude of functionalities. These can be accessed through the `HeadsPluginApi.getHeadsPluginServices()` method. You can get an instance of this class like so:
 
-``` 
+```java
 Optional<HeadsPluginServices> optionalServices = HeadsPluginApi.getHeadsPluginServices();
 HeadsPluginServices services = optionalServices.orElseThrow(IllegalStateException::new);
 ```
