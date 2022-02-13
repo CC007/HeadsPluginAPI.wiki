@@ -3,7 +3,8 @@
 The api provides a multitude of functionalities. These can be accessed through the `HeadsPluginApi.getHeadsPluginServices()` method. You can get an instance of this class like so:
 
 ``` 
-Optional<HeadsPluginServices> services = HeadsPluginApi.getHeadsPluginServices();
+Optional<HeadsPluginServices> optionalServices = HeadsPluginApi.getHeadsPluginServices();
+HeadsPluginServices services = optionalServices.orElseThrow(IllegalStateException::new);
 ```
 Once the plugin is loaded, this optional will always be loaded, but only once the plugin's `onEnable()` method has completed.
 
