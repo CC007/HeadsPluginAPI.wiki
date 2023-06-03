@@ -9,7 +9,7 @@ If you want to use the API in your own plugin, you can import the following depe
 ```
 <!-- HeadsPlugin API -->
 <dependency>
-    <groupId>com.github.CC007.headsplugin-build</groupId>
+    <groupId>com.github.CC007</groupId>
     <artifactId>headsplugin-api</artifactId>
     <version>3.0.0</version>
     <scope>provided</scope>
