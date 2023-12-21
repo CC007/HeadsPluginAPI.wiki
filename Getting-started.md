@@ -34,6 +34,6 @@ Be sure to follow [this](https://docs.github.com/en/packages/working-with-a-gith
 
 ## Javadoc
 
-To get a better description of what all the functions in the API do, you an attach a javadoc file to the HeadsPluginAPI library/dependency. You can find the Javadoc file [here](https://github.com/CC007/HeadsPluginAPI/blob/develop/docs/v3.3.0/headsplugin-api-3.3.0-javadoc.jar).
+To get a better description of what all the functions in the API do, you an attach a javadoc file to the HeadsPluginAPI library/dependency. You can find the Javadoc file [here](https://github.com/CC007/HeadsPluginAPI/raw/develop/docs/v3.3.0/headsplugin-api-3.3.0-javadoc.jar).
 
 If you want to look at the javadoc yourself, you can find it here: https://cc007.github.io/HeadsPluginAPI/v3.3.0/apidocs/
