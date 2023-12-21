@@ -19,3 +19,10 @@ This API provides the following services:
 | HeadToItemstackMapper | services.headToItemstackMapper() | Used to turn a Head object into a Bukkit Itemstack object |
 
 For a more in depth description, you can check the [API docs](https://cc007.github.io/HeadsPluginAPI/v3.0.0/apidocs/com/github/cc007/headsplugin/api/business/services/heads/package-summary.html)
+
+## Events
+
+This API provides 2 events: 
+
+ - [`CategoryUpdatedEvent`](https://cc007.github.io/HeadsPluginAPI/v3.3.0/apidocs/com/github/cc007/headsplugin/api/business/domain/events/CategoryUpdatedEvent.html), an event that is fired whenever every individual category is done updating.
+ - [`CategoriesUpdatedEvent`](https://cc007.github.io/HeadsPluginAPI/v3.3.0/apidocs/com/github/cc007/headsplugin/api/business/domain/events/CategoriesUpdatedEvent.html), an event that is fired whenever all (necessary) categories are done updating.
